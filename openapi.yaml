@@ -29,7 +29,7 @@ info:
   license:
     name: MIT
     url: https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE
-  version: 8.31.0
+  version: 8.32.0
 servers:
   - url: https://api.pandadoc.com
     description: Public API
@@ -2197,6 +2197,10 @@ paths:
       description: |
         Creates a document session for a recipient to view and sign a document.
 
+        Identify the recipient by exactly one of `recipient` (email) or `recipient_id`. Use `recipient_id` for recipients created without an email address. Passing both, or neither, returns a 400 error.
+
+        This endpoint has no `silent` parameter. To avoid sending notifications to the recipient, pass `silent: true` to [Send Document](https://developers.pandadoc.com/reference/send-document).
+
         > 📘 How to create an Embedded Sign session
         > For more information on how to create an Embedded Sign session, see the [Embedded Signing](https://developers.pandadoc.com/docs/embedded-signing) documentation.
       parameters:
@@ -2219,6 +2223,10 @@ paths:
               Signing session:
                 value:
                   recipient: test@mail.com
+                  lifetime: 900
+              Signing session by recipient ID:
+                value:
+                  recipient_id: mCoyYw4MSDYCVFE5x5EdTH
                   lifetime: 900
       responses:
         '201':
@@ -13482,11 +13490,18 @@ components:
           example: 985b695b56eaaa571e9bb8e522afd5bd335c32d7
     DocumentCreateLinkRequest:
       type: object
+      description: Pass exactly one of `recipient` or `recipient_id`. Passing both, or neither, returns a 400 error.
       properties:
         recipient:
           type: string
-          description: Email address of the person who will receive access to the document.
+          description: Email address of the person who will receive access to the document. Required unless `recipient_id` is passed.
           example: josh@example.com
+        recipient_id:
+          type: string
+          description: |
+            Recipient ID from the `recipients[].id` field of [Document Details](https://developers.pandadoc.com/reference/document-details). Required unless `recipient` is passed.
+            Use it for recipients created without an email address. Recipient groups are not supported.
+          example: mCoyYw4MSDYCVFE5x5EdTH
         lifetime:
           type: number
           description: |
@@ -13495,8 +13510,6 @@ components:
             If not specified, the default value is 1 hour (3600 seconds).
           example: 900
           default: 3600
-      required:
-        - recipient
     DocumentCreateLinkResponse:
       type: object
       properties:
