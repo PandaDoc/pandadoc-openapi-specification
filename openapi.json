@@ -13,7 +13,7 @@
       "name": "MIT",
       "url": "https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE"
     },
-    "version": "9.0.0"
+    "version": "9.1.0"
   },
   "servers": [
     {
@@ -2576,7 +2576,8 @@
                                     "header": "string",
                                     "name": "string",
                                     "merge_name": "string",
-                                    "hidden": false
+                                    "hidden": false,
+                                    "hidden_in_content": false
                                   }
                                 ],
                                 "items": [
@@ -17327,7 +17328,12 @@
                   "nullable": true
                 },
                 "hidden": {
-                  "type": "boolean"
+                  "type": "boolean",
+                  "description": "Hidden in the quote builder and in the document content."
+                },
+                "hidden_in_content": {
+                  "type": "boolean",
+                  "description": "Hidden in the document content. Always true for a hidden column; otherwise the column is still visible in the quote builder."
                 },
                 "formula_expression": {
                   "type": "string",
@@ -24453,7 +24459,12 @@
                         "nullable": true
                       },
                       "hidden": {
-                        "type": "boolean"
+                        "type": "boolean",
+                        "description": "Hidden in the quote builder and in the document content."
+                      },
+                      "hidden_in_content": {
+                        "type": "boolean",
+                        "description": "Hidden in the document content, still visible in the quote builder. Omitted leaves the value unchanged. A hidden column is always hidden in the content, regardless of this value."
                       },
                       "formula_expression": {
                         "type": "string",
