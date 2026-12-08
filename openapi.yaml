@@ -29,7 +29,7 @@ info:
   license:
     name: MIT
     url: https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE
-  version: 9.1.0
+  version: 9.1.1
 servers:
   - url: https://api.pandadoc.com
     description: Public API
