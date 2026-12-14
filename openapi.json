@@ -13,7 +13,7 @@
       "name": "MIT",
       "url": "https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE"
     },
-    "version": "9.1.1"
+    "version": "9.2.0"
   },
   "servers": [
     {
@@ -15955,7 +15955,7 @@
       },
       "DocumentUpdateRequestField": {
         "type": "object",
-        "description": "Set specific values to the fields. This object maps merge field names to their corresponding values.\n\nEach key represents a merge field name, and each value is an object containing the data to populate that field with. The structure allows you to pre-populate various field types including text inputs, checkboxes, dropdowns, and date fields.\n\n**Key Points:**\n- Keys must match the exact merge field names from your template or file.\n- Values must be wrapped in an object with a `value` property.\n- Supported value types: string, number, boolean.\n- Date fields should use RFC 3339 format (e.g., '2019-12-31T00:00:00.000Z').\n- Signature fields cannot be pre-filled.\n\n**Example Usage:**\n- Text field: `\"CustomerName\": {\"value\": \"John Doe\"}`\n- Checkbox: `\"AgreeToTerms\": {\"value\": true}`\n- Date field: `\"DeliveryDate\": {\"value\": \"2019-12-31T00:00:00.000Z\"}`\n",
+        "description": "Set specific values to the fields. This object maps merge field names or field UUIDs to their corresponding values.\n\nEach key is a field's `merge_field` or its `uuid` from document details, and each value is an object containing the data to populate that field with. The structure allows you to pre-populate various field types including text inputs, checkboxes, dropdowns, and date fields.\n\n**Key Points:**\n- Keys must match the exact merge field names from your template or file, or field UUIDs from document details.\n- Merge field names are matched first. Updating a field by UUID also updates its copies.\n- Values must be wrapped in an object with a `value` property.\n- Supported value types: string, number, boolean.\n- Date fields should use RFC 3339 format (e.g., '2019-12-31T00:00:00.000Z').\n- Only text, checkbox, dropdown, radio button and date fields can be pre-filled.\n- A key that matches no field, or a field that can't be pre-filled, returns a 400 error.\n\n**Example Usage:**\n- Text field: `\"CustomerName\": {\"value\": \"John Doe\"}`\n- Checkbox: `\"AgreeToTerms\": {\"value\": true}`\n- Date field: `\"DeliveryDate\": {\"value\": \"2019-12-31T00:00:00.000Z\"}`\n- Field by UUID: `\"7d5c8d6e-0a3b-4f1e-9c2d-5b8a1f3e6c4d\": {\"value\": true}`\n",
         "example": {
           "Like": {
             "value": true
