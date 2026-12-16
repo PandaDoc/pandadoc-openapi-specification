@@ -13,7 +13,7 @@
       "name": "MIT",
       "url": "https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE"
     },
-    "version": "9.2.0"
+    "version": "9.3.0"
   },
   "servers": [
     {
@@ -3208,6 +3208,23 @@
                 "value": true
               }
             }
+          },
+          {
+            "name": "certificate",
+            "in": "query",
+            "required": false,
+            "description": "Select the certificate mode for the downloaded document. `per_section`\nincludes a certificate after each section; `no_certificate` omits it.\nThe requested mode must be allowed by the workspace settings. If omitted,\nthe document is downloaded with `per_section`.\n",
+            "schema": {
+              "$ref": "#/components/schemas/DocumentDownloadCertificateModeEnum"
+            },
+            "examples": {
+              "Certificate per section": {
+                "value": "per_section"
+              },
+              "No certificate": {
+                "value": "no_certificate"
+              }
+            }
           }
         ],
         "responses": {
@@ -3230,6 +3247,34 @@
               }
             }
           },
+          "400": {
+            "description": "Invalid certificate mode or a mode unsupported for the document.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentDownloadValidationError"
+                },
+                "examples": {
+                  "Invalid certificate mode": {
+                    "value": {
+                      "type": "validation_error",
+                      "detail": {
+                        "certificate": [
+                          "\"invalid\" is not a valid choice."
+                        ]
+                      }
+                    }
+                  },
+                  "Unsupported certificate mode": {
+                    "value": {
+                      "type": "validation_error",
+                      "detail": "Downloading with the 'no_certificate' certificate mode is not supported for this document."
+                    }
+                  }
+                }
+              }
+            }
+          },
           "401": {
             "$ref": "#/components/responses/401AuthError"
           },
@@ -3240,7 +3285,33 @@
             "$ref": "#/components/responses/404NotFound"
           },
           "409": {
-            "$ref": "#/components/responses/409Conflict"
+            "description": "The document is in a conflicting state, or the requested signed file is\nstill being produced. When a certificate mode is requested and generation\nis in progress, retry after the number of seconds in `Retry-After`.\n",
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying when the requested file is being produced.",
+                "required": false,
+                "schema": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "example": 5
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConflictError"
+                },
+                "examples": {
+                  "File being produced": {
+                    "value": {
+                      "id": "mXpGsEBHdSFW97zKXq75hm",
+                      "info_message": "The document is not completed yet. Signed download assets are still being produced. Please retry this request."
+                    }
+                  }
+                }
+              }
+            }
           },
           "429": {
             "$ref": "#/components/responses/429TooManyRequests"
@@ -18783,6 +18854,38 @@
             "type": "string",
             "example": "2017-08-29T22:18:44.315Z",
             "description": "The date and time when the session will expire."
+          }
+        }
+      },
+      "DocumentDownloadCertificateModeEnum": {
+        "type": "string",
+        "description": "Certificate placement in the downloaded protected document.",
+        "enum": [
+          "per_section",
+          "no_certificate"
+        ],
+        "default": "per_section"
+      },
+      "DocumentDownloadValidationError": {
+        "type": "object",
+        "description": "The requested certificate mode is invalid or unsupported for the document.",
+        "properties": {
+          "type": {
+            "type": "string",
+            "example": "validation_error"
+          },
+          "detail": {
+            "description": "A validation message or field-specific validation errors.",
+            "oneOf": [
+              {
+                "type": "string",
+                "example": "Downloading with the 'no_certificate' certificate mode is not supported for this document."
+              },
+              {
+                "type": "object",
+                "additionalProperties": true
+              }
+            ]
           }
         }
       },
