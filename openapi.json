@@ -13,7 +13,7 @@
       "name": "MIT",
       "url": "https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE"
     },
-    "version": "9.3.2"
+    "version": "9.3.3"
   },
   "servers": [
     {
@@ -4232,24 +4232,187 @@
                     "value": {
                       "fields": [
                         {
-                          "uuid": "d6948f39-612a-4626-a439-ca9e0cbbda7c",
-                          "name": "Text",
+                          "uuid": "18a0721d-4f13-4f99-ad49-afbfc2c6c10c",
+                          "name": "Signature",
                           "title": "",
-                          "value": "",
+                          "value": {},
+                          "is_filled": true,
                           "assigned_to": {
-                            "id": "",
-                            "first_name": "",
-                            "last_name": "",
-                            "email": "",
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
                             "phone": "",
-                            "recipient_type": "",
+                            "recipient_type": "signer",
                             "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
                             "signing_order": null,
-                            "delivery_methods": {},
-                            "redirect": {},
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
                             "type": "recipient"
                           },
-                          "field_id": "text_d6948f39-612a-4626-a439-ca9e0cbbda7c",
+                          "field_id": "Signature1",
+                          "type": "signature",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Signature"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "184",
+                              "anchor_point": "topleft"
+                            },
+                            "style": {
+                              "width": 190,
+                              "height": 68
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "c78490b5-b13d-4d13-ba83-f1eeb1417543",
+                          "name": "Initials",
+                          "title": "",
+                          "value": {},
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Initials1",
+                          "type": "initials",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Initials"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "267",
+                              "anchor_point": "topleft"
+                            },
+                            "style": {
+                              "width": 100,
+                              "height": 68
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "ffb53242-6ecd-44b2-ba69-d9c91377f296",
+                          "name": "Date",
+                          "title": "",
+                          "value": "2026-09-18T00:00:00",
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Date1",
+                          "type": "date",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Select date",
+                            "masked": false,
+                            "autofilled": false,
+                            "autofill_interval": null,
+                            "date_format": "MMMM d, yyyy"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "273",
+                              "offset_y": "191",
+                              "anchor_point": "topleft"
+                            },
+                            "style": {
+                              "width": 170,
+                              "height": 27
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ",
+                          "merge_field": null
+                        },
+                        {
+                          "uuid": "cdeba44a-2179-4780-bf89-612360bb995a",
+                          "name": "Text",
+                          "title": "",
+                          "value": "Sample text value",
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Text1",
                           "type": "text",
                           "settings": {
                             "required": true,
@@ -4260,17 +4423,599 @@
                           "layout": {
                             "page": 1,
                             "position": {
-                              "offset_x": 1,
-                              "offset_y": 1,
+                              "offset_x": "198",
+                              "offset_y": "274",
                               "anchor_point": "topleft"
                             },
                             "style": {
-                              "width": 1,
-                              "height": 1
+                              "width": 160,
+                              "height": 27
                             }
                           },
-                          "placement": "absolute",
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ",
                           "merge_field": null
+                        },
+                        {
+                          "uuid": "b5612305-60db-42eb-9c8a-3aae12be61be",
+                          "name": "Click to upload a file",
+                          "title": "",
+                          "value": {
+                            "name": "example-file.jpg",
+                            "url": "https://uploadfields.pandadoc-static.com/collect_files/00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000-example-file.jpg?Expires=1789734284&Signature=example&Key-Pair-Id=EXAMPLEKEY"
+                          },
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "CollectFile1",
+                          "type": "collect_file",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Click to upload a file",
+                            "caption": "You can upload your file here",
+                            "anybody_can_download": true
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "366",
+                              "anchor_point": "topleft"
+                            },
+                            "style": {
+                              "width": 180,
+                              "height": 28
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "3026f7ad-fd6e-4320-a76d-e2bb30ad4e62",
+                          "name": "radio_buttons",
+                          "title": "",
+                          "value": "Radio button 1",
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "RadioButtons1",
+                          "type": "radio_buttons",
+                          "settings": {
+                            "required": true,
+                            "show_values": true,
+                            "options": [
+                              {
+                                "value": "73b26d73-fe14-4037-bdf2-a95d95e7a2b7",
+                                "text": "Radio button 1",
+                                "position": {
+                                  "offset_x": 0,
+                                  "offset_y": 0
+                                }
+                              },
+                              {
+                                "value": "b50637ed-113d-4c09-8b2f-5b03ba063cbc",
+                                "text": "Radio button 2",
+                                "position": {
+                                  "offset_x": 0,
+                                  "offset_y": 38
+                                }
+                              }
+                            ]
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "423",
+                              "anchor_point": "topleft"
+                            },
+                            "style": {
+                              "width": 16,
+                              "height": 16
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ",
+                          "merge_field": "radio_buttons"
+                        },
+                        {
+                          "uuid": "549e7f9d-954a-4cb8-b279-d2b4ec7396a7",
+                          "name": "Checkbox",
+                          "title": "",
+                          "value": true,
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Checkbox1",
+                          "type": "checkbox",
+                          "settings": {
+                            "required": true
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "223",
+                              "offset_y": "439",
+                              "anchor_point": "topleft"
+                            },
+                            "style": {
+                              "width": 22,
+                              "height": 22
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ",
+                          "merge_field": null
+                        },
+                        {
+                          "uuid": "1a6c2262-9c43-456a-81c1-b9e8fd518213",
+                          "name": "dropdown_choice",
+                          "title": "",
+                          "value": "dropdown choice 1",
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Dropdown1",
+                          "type": "dropdown",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Please select...",
+                            "masked": false,
+                            "options": [
+                              {
+                                "value": "876d695e-045e-44bd-8d1d-15ff8a4c5970",
+                                "text": "dropdown choice 1"
+                              },
+                              {
+                                "value": "6475dbe3-cfe9-4a59-8fde-a175c987323e",
+                                "text": "dropdown choice 2"
+                              }
+                            ]
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "326.5",
+                              "anchor_point": "topleft"
+                            },
+                            "style": {
+                              "width": 160,
+                              "height": 27
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ",
+                          "merge_field": "dropdown_choice"
+                        },
+                        {
+                          "uuid": "cd3acfae-a9d9-4ecf-99aa-aa177b862468",
+                          "name": "Provide card details",
+                          "title": "",
+                          "value": "",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "PaymentDetails1",
+                          "type": "payment_details",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Provide card details",
+                            "collector_uuid": "d44e4d77-07e3-4f86-a1e6-fe3592cf7d1f"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "399.5",
+                              "anchor_point": "bottomleft"
+                            },
+                            "style": {
+                              "width": 238,
+                              "height": 34
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "53028b11-60d5-48d5-9582-e974f2eba136",
+                          "name": "Provide card details",
+                          "title": "",
+                          "value": "",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "PaymentDetails2",
+                          "type": "payment_details",
+                          "settings": {
+                            "required": false,
+                            "placeholder": "Provide card details",
+                            "collector_uuid": "f92b4fb3-28b2-4cfc-9c44-5aaabee41737"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "350.5",
+                              "anchor_point": "bottomleft"
+                            },
+                            "style": {
+                              "width": 238,
+                              "height": 34
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "9c45e71c-5fc5-4168-b456-d9f83635527f",
+                          "name": "Stamp",
+                          "title": "",
+                          "value": {},
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "wwyguZz2kPgqMGeAQvFPDa",
+                            "first_name": "John",
+                            "last_name": "Doe",
+                            "email": "john.doe@example.com",
+                            "phone": "",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Client",
+                            "roles": [
+                              "Client"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Stamp1",
+                          "type": "stamp",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Stamp"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "225.5",
+                              "anchor_point": "bottomleft"
+                            },
+                            "style": {
+                              "width": 150,
+                              "height": 150
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "73329c1a-9985-4838-ab50-cb8e0cb90b3d",
+                          "name": "Signature",
+                          "title": "",
+                          "value": {},
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "NCskMnrHKqvYAMKviGZ62K",
+                            "first_name": "Jane",
+                            "last_name": "Doe",
+                            "email": "jane.doe@example.com",
+                            "phone": "+1 555 123 4567",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Sender",
+                            "roles": [
+                              "Sender"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Signature2",
+                          "type": "signature",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Signature"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "0",
+                              "offset_y": "71",
+                              "anchor_point": "bottomleft"
+                            },
+                            "style": {
+                              "width": 190,
+                              "height": 68
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "c0f4c5b4-aed8-41fb-813d-1d930ab85422",
+                          "name": "Initials",
+                          "title": "",
+                          "value": {},
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "NCskMnrHKqvYAMKviGZ62K",
+                            "first_name": "Jane",
+                            "last_name": "Doe",
+                            "email": "jane.doe@example.com",
+                            "phone": "+1 555 123 4567",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Sender",
+                            "roles": [
+                              "Sender"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Initials2",
+                          "type": "initials",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Initials"
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "115",
+                              "offset_y": "154",
+                              "anchor_point": "bottomleft"
+                            },
+                            "style": {
+                              "width": 100,
+                              "height": 68
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
+                        },
+                        {
+                          "uuid": "f8bbd04b-18a0-4e8a-b1c8-f94258e0021d",
+                          "name": "sender_name",
+                          "title": "",
+                          "value": "",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "NCskMnrHKqvYAMKviGZ62K",
+                            "first_name": "Jane",
+                            "last_name": "Doe",
+                            "email": "jane.doe@example.com",
+                            "phone": "+1 555 123 4567",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Sender",
+                            "roles": [
+                              "Sender"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "Text2",
+                          "type": "text",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Insert your name",
+                            "masked": true,
+                            "multiline": true
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "175",
+                              "offset_y": "48.5",
+                              "anchor_point": "bottomleft"
+                            },
+                            "style": {
+                              "width": 160,
+                              "height": 27
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ",
+                          "merge_field": "sender_name"
+                        },
+                        {
+                          "uuid": "5bb02526-5b86-482e-b427-74d9a96b07ce",
+                          "name": "Click to upload a file",
+                          "title": "",
+                          "value": {},
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "NCskMnrHKqvYAMKviGZ62K",
+                            "first_name": "Jane",
+                            "last_name": "Doe",
+                            "email": "jane.doe@example.com",
+                            "phone": "+1 555 123 4567",
+                            "recipient_type": "signer",
+                            "has_completed": false,
+                            "role": "Sender",
+                            "roles": [
+                              "Sender"
+                            ],
+                            "signing_order": null,
+                            "delivery_methods": {
+                              "sms": false,
+                              "email": true
+                            },
+                            "redirect": {
+                              "is_enabled": false,
+                              "url": null
+                            },
+                            "type": "recipient"
+                          },
+                          "field_id": "CollectFile2",
+                          "type": "collect_file",
+                          "settings": {
+                            "required": true,
+                            "placeholder": "Click to upload a file",
+                            "caption": "Upload the file here",
+                            "anybody_can_download": true
+                          },
+                          "layout": {
+                            "page": 1,
+                            "position": {
+                              "offset_x": "303",
+                              "offset_y": "225.5",
+                              "anchor_point": "bottomleft"
+                            },
+                            "style": {
+                              "width": 180,
+                              "height": 28
+                            }
+                          },
+                          "section_uuid": "F867JXEtALKA9XoPQpPDHJ"
                         }
                       ]
                     }
@@ -4308,8 +5053,8 @@
                           "layout": {
                             "page": 1,
                             "position": {
-                              "offset_x": 1,
-                              "offset_y": 1,
+                              "offset_x": "1",
+                              "offset_y": "1",
                               "anchor_point": "topleft"
                             },
                             "style": {
@@ -4596,8 +5341,8 @@
                           "layout": {
                             "page": 1,
                             "position": {
-                              "offset_x": 1,
-                              "offset_y": 1,
+                              "offset_x": "1",
+                              "offset_y": "1",
                               "anchor_point": "topleft"
                             },
                             "style": {
@@ -20013,7 +20758,7 @@
         "example": "topleft"
       },
       "DocumentFieldsLayout": {
-        "description": "Page, position and size of a field placed on a document.",
+        "description": "Page, position, and size of a field placed on a document.",
         "type": "object",
         "properties": {
           "page": {
@@ -20023,12 +20768,14 @@
             "type": "object",
             "properties": {
               "offset_x": {
-                "type": "number",
-                "minimum": 0
+                "type": "string",
+                "description": "Horizontal offset in pixels from the anchor point, serialized as a decimal string.",
+                "example": "0"
               },
               "offset_y": {
-                "type": "number",
-                "minimum": 0
+                "type": "string",
+                "description": "Vertical offset in pixels from the anchor point, serialized as a decimal string.",
+                "example": "184"
               },
               "anchor_point": {
                 "$ref": "#/components/schemas/DocumentFieldAnchorPointEnum"
@@ -20079,16 +20826,17 @@
           "value": {
             "type": "string",
             "format": "uuid",
-            "description": "Option ID."
+            "example": "73b26d73-fe14-4037-bdf2-a95d95e7a2b7",
+            "description": "Unique identifier of the option, generated by the API."
           },
           "text": {
             "type": "string",
             "description": "Option label.",
-            "example": "Yes"
+            "example": "Option 1"
           },
           "position": {
             "type": "object",
-            "description": "Option position relative to the field. Returned for `radio_buttons` fields.",
+            "description": "Option position relative to the field. Present only for `radio_buttons` options.",
             "properties": {
               "offset_x": {
                 "type": "number",
@@ -20098,72 +20846,82 @@
                 "type": "number",
                 "example": 38
               }
-            }
+            },
+            "required": [
+              "offset_x",
+              "offset_y"
+            ]
           }
-        }
+        },
+        "required": [
+          "text"
+        ]
       },
       "DocumentFieldSettings": {
         "type": "object",
-        "description": "Field configuration. The returned properties depend on the field `type`.\n",
+        "description": "Field configuration returned by the API. Every property is optional here because\nthe set that actually appears depends on the field `type` — see each property's\ndescription for which type(s) it applies to.\n",
         "properties": {
           "required": {
             "type": "boolean",
             "example": true,
-            "description": "Whether the recipient must complete the field."
+            "description": "Whether the recipient must complete the field. Present on all field types."
           },
           "placeholder": {
             "type": "string",
             "example": "Enter value",
-            "description": "Placeholder text shown in the field. Applies to all field types except `checkbox` and `radio_buttons`."
+            "description": "Placeholder text shown in the field. Applies to date, text, dropdown, payment_details, collect_file, signature, stamp, and initials fields. Not present on radio_buttons or checkbox fields.\n"
           },
           "masked": {
             "type": "boolean",
             "example": false,
-            "description": "Whether the entered value is hidden behind a mask. Applies to text, date, and dropdown fields."
+            "description": "Whether the entered value is hidden behind a mask. Applies to date, text, and dropdown fields only."
           },
           "multiline": {
             "type": "boolean",
-            "example": false,
-            "description": "Whether the value can span multiple lines. Applies to text fields."
+            "example": true,
+            "description": "Whether the value can span multiple lines. Applies to text fields only."
           },
           "autofilled": {
             "type": "boolean",
             "example": false,
-            "description": "Whether the date is filled in automatically. Applies to date fields."
+            "description": "Whether the date field is automatically filled in. Applies to date fields only."
           },
           "autofill_interval": {
             "type": "integer",
             "format": "int32",
             "nullable": true,
             "example": null,
-            "description": "Interval used to autofill the date. Applies to date fields."
+            "description": "Number of days used to autofill the date, when `autofilled` is `true`. Applies to date fields only."
           },
           "date_format": {
             "type": "string",
-            "example": "MM / dd / yyyy",
-            "description": "Date display format. Applies to date fields."
+            "example": "MMMM d, yyyy",
+            "description": "Format used to display the date value. Applies to date fields only."
           },
           "collector_uuid": {
             "type": "string",
             "format": "uuid",
-            "description": "Payment collector ID. Applies to payment fields."
+            "example": "d44e4d77-07e3-4f86-a1e6-fe3592cf7d1f",
+            "description": "UUID of the linked payment collector. Applies to payment_details fields only."
           },
           "caption": {
             "type": "string",
-            "description": "Caption shown to the recipient. Applies to collected file fields."
+            "example": "You can upload your file here",
+            "description": "Caption text shown under the upload prompt. Applies to collect_file fields only."
           },
           "anybody_can_download": {
             "type": "boolean",
-            "description": "Whether any recipient can download the uploaded file. Applies to collected file fields."
+            "example": true,
+            "description": "Whether any recipient can download the uploaded file. Applies to collect_file fields only."
           },
           "show_values": {
             "type": "boolean",
             "example": true,
-            "description": "Whether option values are shown next to the radio buttons. Applies to `radio_buttons` fields."
+            "description": "Whether option values are shown next to the radio buttons. Applies to `radio_buttons` fields only."
           },
           "options": {
             "type": "array",
-            "description": "Selectable options. Applies to `radio_buttons` and `dropdown` fields.",
+            "description": "Selectable options. Applies to `radio_buttons` and `dropdown` fields. Only `radio_buttons` options include a `position`.\n",
             "items": {
               "$ref": "#/components/schemas/DocumentFieldOption"
             }
@@ -20222,6 +20980,18 @@
               "has_completed": {
                 "type": "boolean"
               },
+              "role": {
+                "type": "string",
+                "nullable": true,
+                "description": "Recipient's role on the document. `null` if not set."
+              },
+              "roles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "All roles assigned to this recipient."
+              },
               "signing_order": {},
               "delivery_methods": {},
               "redirect": {},
@@ -20235,7 +21005,8 @@
           },
           "section_uuid": {
             "type": "string",
-            "format": "uuid"
+            "description": "Short UUID of the section containing this field. Not a canonical UUID — PandaDoc's public API always encodes this as a short, non-dashed identifier.\n",
+            "example": "F867JXEtALKA9XoPQpPDHJ"
           },
           "placement": {
             "$ref": "#/components/schemas/DocumentFieldPlacementEnum"
@@ -20330,6 +21101,62 @@
           }
         }
       },
+      "DocumentFieldsLayoutCreate": {
+        "description": "Page, position, and size of a field to place on a document.",
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer"
+          },
+          "position": {
+            "type": "object",
+            "properties": {
+              "offset_x": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Horizontal offset in pixels from the anchor point.",
+                "example": 0
+              },
+              "offset_y": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Vertical offset in pixels from the anchor point.",
+                "example": 184
+              },
+              "anchor_point": {
+                "$ref": "#/components/schemas/DocumentFieldAnchorPointEnum"
+              }
+            },
+            "required": [
+              "offset_x",
+              "offset_y",
+              "anchor_point"
+            ]
+          },
+          "style": {
+            "type": "object",
+            "properties": {
+              "width": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "width",
+              "height"
+            ]
+          }
+        },
+        "required": [
+          "page",
+          "position",
+          "style"
+        ]
+      },
       "DocumentFieldsFieldCreate": {
         "description": "A field to place on a document when creating fields via the API.",
         "type": "object",
@@ -20353,7 +21180,7 @@
             "$ref": "#/components/schemas/DocumentFieldSettingsCreate"
           },
           "layout": {
-            "$ref": "#/components/schemas/DocumentFieldsLayout"
+            "$ref": "#/components/schemas/DocumentFieldsLayoutCreate"
           }
         },
         "required": [
