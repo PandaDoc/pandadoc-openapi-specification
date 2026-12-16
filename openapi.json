@@ -13,7 +13,7 @@
       "name": "MIT",
       "url": "https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE"
     },
-    "version": "9.3.0"
+    "version": "9.3.1"
   },
   "servers": [
     {
@@ -10609,23 +10609,29 @@
                 "examples": {
                   "Create Notarization Request": {
                     "value": {
-                      "id": "f75e053a-25e8-40be-8681-fd755ade2a2b",
-                      "name": "test",
+                      "id": "a7c3e9d1-4b6f-4a82-9c15-7e2d8f3b1a6c",
+                      "name": "Property Lease Agreement",
                       "status": "SENT",
-                      "date_created": "2023-04-14T16:33:06.938984Z",
+                      "date_created": "2025-06-10T09:42:17.503000Z",
                       "date_accepted": null,
                       "created_by": {
-                        "first_name": "test",
-                        "last_name": "test",
-                        "email": "user@example.com",
+                        "first_name": "John",
+                        "last_name": "Doe",
+                        "email": "john.doe@example.com",
                         "user_id": "nyAnVpY7pZ23FBve8s9xgk"
                       },
                       "invitees": [
                         {
-                          "first_name": "test",
-                          "last_name": "test",
-                          "email": "signer@example.com",
-                          "notarization_link": "https://notarize.pandadoc.com/session-request#/?requestId=f75e053a-25e8-40be-8681-fd755ade2a2b&inviteeId=2fbb4cbf-d461-4421-94cf-eaadcb9627e0"
+                          "first_name": "Jane",
+                          "last_name": "Signer",
+                          "email": "jane.signer@example.com",
+                          "notarization_link": "https://meet-notarize.pandadoc.com/#/create-session?requestId=a7c3e9d1-4b6f-4a82-9c15-7e2d8f3b1a6c&inviteeId=3fa85f64-5717-4562-b3fc-2c963f66afa6"
+                        },
+                        {
+                          "first_name": "Mark",
+                          "last_name": "Smith",
+                          "email": "mark.smith@example.com",
+                          "notarization_link": "https://meet-notarize.pandadoc.com/#/create-session?requestId=a7c3e9d1-4b6f-4a82-9c15-7e2d8f3b1a6c&inviteeId=7c9e6679-7425-40de-944b-e07fc1f90ae7"
                         }
                       ]
                     }
@@ -10679,6 +10685,40 @@
                   "$ref": "#/components/schemas/NotarizationRequestDetailsResponse"
                 },
                 "examples": {
+                  "Sent Notarization Request Details": {
+                    "value": {
+                      "id": "d4b6c186-2f0a-4b1d-9bb7-9fb7ba7e9a1b",
+                      "status": "SENT",
+                      "document_id": "B7mXk2RtQZ9LpWvNaJhDcY",
+                      "date_created": "2025-04-02T11:26:08.511000Z",
+                      "date_started": null,
+                      "date_completed": null,
+                      "created_by": {
+                        "user_id": "nyAnVpY7pZ23FBve8s9xgk",
+                        "email": "john.doe@example.com",
+                        "first_name": "John",
+                        "last_name": "Doe"
+                      },
+                      "invitees": [
+                        {
+                          "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+                          "email": "jane.signer@example.com",
+                          "first_name": "Jane",
+                          "last_name": "Signer"
+                        },
+                        {
+                          "id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+                          "email": "john.signer@example.com",
+                          "first_name": "John",
+                          "last_name": "Signer"
+                        }
+                      ],
+                      "signed_documents": [],
+                      "recording": null,
+                      "termination_reason": null,
+                      "termination_details": null
+                    }
+                  },
                   "Notarization Request Details": {
                     "value": {
                       "id": "string",
@@ -10760,6 +10800,9 @@
                 }
               }
             }
+          },
+          "400": {
+            "$ref": "#/components/responses/400BadRequestV2"
           },
           "401": {
             "$ref": "#/components/responses/401AuthErrorV2"
