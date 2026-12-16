@@ -13,7 +13,7 @@
       "name": "MIT",
       "url": "https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE"
     },
-    "version": "9.3.1"
+    "version": "9.3.2"
   },
   "servers": [
     {
@@ -7567,7 +7567,7 @@
             },
             "examples": {
               "Template Details": {
-                "value": "vibuun3DXG8QDDLfXm27Ne"
+                "value": "kdk5rUayVDX9SWzNMJ5mJX"
               }
             }
           }
@@ -7583,70 +7583,823 @@
                 "examples": {
                   "Template Details": {
                     "value": {
-                      "id": "vibuun3DXG8QDDLfXm27Ne",
-                      "name": "New template",
-                      "date_created": "2024-07-15T17:44:07.524617Z",
-                      "date_modified": "2024-07-15T17:44:07.613821Z",
-                      "content_date_modified": "2024-07-15T17:44:08.685118Z",
+                      "id": "kdk5rUayVDX9SWzNMJ5mJX",
+                      "name": "API get template details test template",
+                      "folder_uuid": "B3kbqVJzK2oTZoYUCa2bMF",
+                      "date_created": "2026-09-24T13:44:31.778556Z",
+                      "date_modified": "2026-09-25T13:43:21.231588Z",
+                      "content_date_modified": "2026-09-25T13:59:04.132044Z",
                       "created_by": {
                         "id": "FA5QAu8UGA3oVDQZuPL75B",
-                        "email": "siarhei.soroka@pandadoc.com",
-                        "first_name": "Siarhei",
-                        "last_name": "Soroka",
+                        "email": "john.doe@example.com",
+                        "first_name": "John",
+                        "last_name": "Doe",
                         "avatar": null,
                         "membership_id": "RyMNXBjBPRppw56TfYBrXi"
                       },
                       "metadata": {},
-                      "tokens": [],
-                      "fields": [],
-                      "pricing": {},
+                      "tokens": [
+                        {
+                          "name": "Quote.Number",
+                          "value": "1234"
+                        },
+                        {
+                          "name": "Deal.CloseDate",
+                          "value": ""
+                        },
+                        {
+                          "name": "Deal.ExpectedGoliveDate",
+                          "value": ""
+                        },
+                        {
+                          "name": "Deal.DealStage",
+                          "value": ""
+                        },
+                        {
+                          "name": "Deal.Amount",
+                          "value": ""
+                        },
+                        {
+                          "name": "Deal.DealName",
+                          "value": ""
+                        },
+                        {
+                          "name": "Client.Company",
+                          "value": ""
+                        },
+                        {
+                          "name": "Company.Name",
+                          "value": ""
+                        },
+                        {
+                          "name": "Company.Industry",
+                          "value": ""
+                        },
+                        {
+                          "name": "Company.Website",
+                          "value": ""
+                        },
+                        {
+                          "name": "Sender.Company",
+                          "value": ""
+                        },
+                        {
+                          "name": "Document.DateCreated",
+                          "value": ""
+                        }
+                      ],
+                      "fields": [
+                        {
+                          "uuid": "4536d791-0208-4ac1-a0a6-7b3f52efaa2e",
+                          "name": "Signature",
+                          "title": "",
+                          "value": {},
+                          "placeholder": "Signature",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "7BNbexcppaHkaALftXZsUR",
+                            "name": "Client",
+                            "signing_order": "2",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "signature_1",
+                          "type": "signature"
+                        },
+                        {
+                          "uuid": "c44d9280-2d63-4410-913e-c4872113ed71",
+                          "name": "Signature",
+                          "title": "",
+                          "value": {},
+                          "placeholder": "Signature",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "TkGjrYnvAkJcQGrjDmCxCZ",
+                            "name": "Sender",
+                            "signing_order": "1",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "Signature1",
+                          "type": "signature"
+                        },
+                        {
+                          "uuid": "055bdb86-a069-49a4-8343-16a0520db0d7",
+                          "name": "Text",
+                          "title": "",
+                          "value": "",
+                          "placeholder": "your@email.com",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "7BNbexcppaHkaALftXZsUR",
+                            "name": "Client",
+                            "signing_order": "2",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "text_1",
+                          "type": "text",
+                          "merge_field": null
+                        },
+                        {
+                          "uuid": "de0ef31a-a854-4415-9083-931f74dbb06a",
+                          "name": "Deal.CloseDate",
+                          "title": "",
+                          "value": null,
+                          "placeholder": "Select date",
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "7BNbexcppaHkaALftXZsUR",
+                            "name": "Client",
+                            "signing_order": "2",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "Date1",
+                          "type": "date",
+                          "merge_field": "Deal.CloseDate"
+                        },
+                        {
+                          "uuid": "20bd4c71-4b0d-4514-aba2-1fc634a66dde",
+                          "name": "Deal.ExpectedGoliveDate",
+                          "title": "",
+                          "value": null,
+                          "placeholder": "Select date",
+                          "is_filled": true,
+                          "assigned_to": {
+                            "id": "TkGjrYnvAkJcQGrjDmCxCZ",
+                            "name": "Sender",
+                            "signing_order": "1",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "Date2",
+                          "type": "date",
+                          "merge_field": "Deal.ExpectedGoliveDate"
+                        },
+                        {
+                          "uuid": "b22f54e3-2ac9-40fd-a89b-a9de6ee6f17c",
+                          "name": "Deal.DealStage",
+                          "title": "",
+                          "value": null,
+                          "placeholder": "Please select...",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "7BNbexcppaHkaALftXZsUR",
+                            "name": "Client",
+                            "signing_order": "2",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "dropdown_1",
+                          "type": "dropdown",
+                          "merge_field": "Deal.DealStage"
+                        },
+                        {
+                          "uuid": "e7f2031b-4978-4ddd-88ff-14f1d304ef64",
+                          "name": "Initials",
+                          "title": "",
+                          "value": {},
+                          "placeholder": "Initials",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "TkGjrYnvAkJcQGrjDmCxCZ",
+                            "name": "Sender",
+                            "signing_order": "1",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "Initials1",
+                          "type": "initials"
+                        },
+                        {
+                          "uuid": "a714c282-d5c2-474a-8817-c8ab9bae94be",
+                          "name": "Click to upload a file",
+                          "title": "",
+                          "value": {},
+                          "placeholder": "Click to upload a file",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "7BNbexcppaHkaALftXZsUR",
+                            "name": "Client",
+                            "signing_order": "2",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "CollectFile1",
+                          "type": "collect_file"
+                        },
+                        {
+                          "uuid": "dbf12356-6bb1-4978-a840-c78e8ae0a910",
+                          "name": "Radio_buttons",
+                          "title": "",
+                          "value": null,
+                          "placeholder": null,
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "7BNbexcppaHkaALftXZsUR",
+                            "name": "Client",
+                            "signing_order": "2",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "RadioButtons1",
+                          "type": "radio_buttons",
+                          "merge_field": ""
+                        },
+                        {
+                          "uuid": "2f04d269-ab65-439c-ab4e-7deb7222d4da",
+                          "name": "Provide card details",
+                          "title": "",
+                          "value": "",
+                          "placeholder": "Provide card details",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "7BNbexcppaHkaALftXZsUR",
+                            "name": "Client",
+                            "signing_order": "2",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "PaymentDetails1",
+                          "type": "payment_details"
+                        },
+                        {
+                          "uuid": "1fdae857-23ce-4802-ad97-042b2b2d43da",
+                          "name": "Stamp",
+                          "title": "",
+                          "value": {},
+                          "placeholder": "Stamp",
+                          "is_filled": false,
+                          "assigned_to": {
+                            "id": "TkGjrYnvAkJcQGrjDmCxCZ",
+                            "name": "Sender",
+                            "signing_order": "1",
+                            "preassigned_person": {
+                              "email": null,
+                              "type": "document sender",
+                              "placeholder_name": null,
+                              "placeholder_source": null
+                            },
+                            "type": "role"
+                          },
+                          "field_id": "Stamp1",
+                          "type": "stamp"
+                        }
+                      ],
+                      "pricing": {
+                        "tables": [
+                          {
+                            "name": "Pricing Table 1",
+                            "id": "ba88a8a0-264b-46a7-9367-057db8080e4b",
+                            "total": "0",
+                            "data_merge_enabled": true,
+                            "is_included_in_total": true,
+                            "summary": {
+                              "subtotal": "0",
+                              "total": "0",
+                              "discount": "0",
+                              "tax": "0",
+                              "fee": "0"
+                            },
+                            "items": [
+                              {
+                                "id": null,
+                                "sku": null,
+                                "qty": "1",
+                                "name": "",
+                                "cost": null,
+                                "price": "0",
+                                "description": "",
+                                "custom_fields": {},
+                                "custom_columns": {
+                                  "Cost": "0",
+                                  "Images": [],
+                                  "Subtotal": "0"
+                                },
+                                "discount": null,
+                                "tax_first": null,
+                                "tax_second": null,
+                                "subtotal": "0",
+                                "options": {
+                                  "qty_editable": false
+                                },
+                                "sale_price": "0",
+                                "taxes": {},
+                                "discounts": {},
+                                "fees": {},
+                                "merged_data": {
+                                  "Name": "",
+                                  "Description": "",
+                                  "Price": "0",
+                                  "QTY": "1",
+                                  "SKU": null,
+                                  "Cost": null,
+                                  "Subtotal": "0",
+                                  "Images": []
+                                }
+                              }
+                            ],
+                            "currency": "USD",
+                            "columns": [
+                              {
+                                "header": "Name",
+                                "name": "Name",
+                                "merge_name": "Name",
+                                "hidden": false
+                              },
+                              {
+                                "header": "Name",
+                                "name": "Description",
+                                "merge_name": "Description",
+                                "hidden": false
+                              },
+                              {
+                                "header": "Name",
+                                "name": "Images",
+                                "merge_name": null,
+                                "hidden": false
+                              },
+                              {
+                                "header": "Price",
+                                "name": "Price",
+                                "merge_name": "Price",
+                                "hidden": false
+                              },
+                              {
+                                "header": "QTY",
+                                "name": "QTY",
+                                "merge_name": "QTY",
+                                "hidden": false
+                              },
+                              {
+                                "header": "Subtotal",
+                                "name": "Subtotal",
+                                "merge_name": "Subtotal",
+                                "hidden": false
+                              },
+                              {
+                                "header": null,
+                                "name": "SKU",
+                                "merge_name": "SKU",
+                                "hidden": true
+                              },
+                              {
+                                "header": null,
+                                "name": "Cost",
+                                "merge_name": null,
+                                "hidden": true
+                              }
+                            ]
+                          }
+                        ],
+                        "total": "880.2675",
+                        "quotes": [
+                          {
+                            "id": "331c362b-bf4b-4887-aba5-f24ff55c0e93",
+                            "currency": "USD",
+                            "total": "880.2675",
+                            "summary": {
+                              "total": "880.2675",
+                              "subtotal": "0",
+                              "one_time_subtotal": "0",
+                              "recurring_subtotal": [],
+                              "total_qty": null,
+                              "custom_fields": {},
+                              "discounts": {},
+                              "fees": {},
+                              "taxes": {
+                                "Tax": {
+                                  "type": "percent",
+                                  "value": "5"
+                                }
+                              },
+                              "total_discount": null,
+                              "total_tax": null,
+                              "total_fee": null,
+                              "total_savings": null,
+                              "total_contract_value": null
+                            },
+                            "sections": [
+                              {
+                                "id": "74456a37-87a2-432d-a184-d59e13412785",
+                                "name": "ITems included",
+                                "total": "338.35",
+                                "summary": {
+                                  "total": "338.35",
+                                  "subtotal": "0",
+                                  "one_time_subtotal": "0",
+                                  "recurring_subtotal": [],
+                                  "total_qty": null,
+                                  "custom_fields": {},
+                                  "discounts": {},
+                                  "fees": {},
+                                  "taxes": {},
+                                  "total_section_value": null
+                                },
+                                "columns": [
+                                  {
+                                    "header": "ITEM",
+                                    "name": "Name",
+                                    "merge_name": "Name",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "Description",
+                                    "name": "Description",
+                                    "merge_name": "Description",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "QTY",
+                                    "name": "Quantity",
+                                    "merge_name": "Quantity",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "UNIT PRICE",
+                                    "name": "Price",
+                                    "merge_name": "Price",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "Discount",
+                                    "name": "Discount",
+                                    "merge_name": "Discount",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "AMOUNT",
+                                    "name": "Total",
+                                    "merge_name": "Total",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "SKU",
+                                    "name": "SKU",
+                                    "merge_name": "SKU",
+                                    "hidden": true
+                                  },
+                                  {
+                                    "header": "Cost",
+                                    "name": "Cost",
+                                    "merge_name": "Cost",
+                                    "hidden": true
+                                  }
+                                ],
+                                "items": [
+                                  {
+                                    "id": "2bfc0cd5-6246-4bf8-94fa-40a794eedf6e",
+                                    "sku": "coffee_maker",
+                                    "name": "Siphon vacuum coffee maker",
+                                    "description": "Its exceptionally effective vacuum brewing method extracts all precious oils of your favorite coffee.&nbsp;",
+                                    "qty": "1",
+                                    "total_qty": null,
+                                    "price": "250",
+                                    "cost": "100",
+                                    "billing_frequency": null,
+                                    "contract_term": null,
+                                    "pricing_method": "flat",
+                                    "type": "product",
+                                    "reference_type": "catalog",
+                                    "reference_id": "8dfe7a21-2b19-e066-fc2a-d5de05923f39",
+                                    "options": {
+                                      "qty_editable": false,
+                                      "selected": true
+                                    },
+                                    "custom_columns": {},
+                                    "multipliers": {},
+                                    "discounts": {
+                                      "Discount": {
+                                        "type": "percent",
+                                        "value": "0"
+                                      }
+                                    },
+                                    "fees": {},
+                                    "taxes": {},
+                                    "total": "250",
+                                    "external_columns": {},
+                                    "overall_total": null,
+                                    "thumbnail": "https://catalog-images.prod.pandadoc-static.com/images/Xk92QpLmNa7VstYbCz3RfH/5a72c4e1-9b3f-4d82-8c1a-2e6f7d9b0a3c/1.jpeg",
+                                    "images": [
+                                      "https://catalog-images.prod.pandadoc-static.com/images/Xk92QpLmNa7VstYbCz3RfH/5a72c4e1-9b3f-4d82-8c1a-2e6f7d9b0a3c/1.jpeg",
+                                      "https://catalog-images.prod.pandadoc-static.com/images/Xk92QpLmNa7VstYbCz3RfH/7c14e8a2-3f6b-4d91-9a5c-1b8e4f2d6a0e/2.jpeg"
+                                    ],
+                                    "merged_data": {
+                                      "Name": "Siphon vacuum coffee maker",
+                                      "Description": "Its exceptionally effective vacuum brewing method extracts all precious oils of your favorite coffee.&nbsp;",
+                                      "Thumbnail": "https://catalog-images.prod.pandadoc-static.com/images/Xk92QpLmNa7VstYbCz3RfH/5a72c4e1-9b3f-4d82-8c1a-2e6f7d9b0a3c/1.jpeg",
+                                      "Images": [
+                                        "https://catalog-images.prod.pandadoc-static.com/images/Xk92QpLmNa7VstYbCz3RfH/5a72c4e1-9b3f-4d82-8c1a-2e6f7d9b0a3c/1.jpeg",
+                                        "https://catalog-images.prod.pandadoc-static.com/images/Xk92QpLmNa7VstYbCz3RfH/7c14e8a2-3f6b-4d91-9a5c-1b8e4f2d6a0e/2.jpeg"
+                                      ],
+                                      "Quantity": "1",
+                                      "Price": "250",
+                                      "Discount": {
+                                        "value": "0",
+                                        "type": "percent"
+                                      },
+                                      "SKU": "coffee_maker",
+                                      "Cost": "100"
+                                    }
+                                  },
+                                  {
+                                    "id": "cbbe5c89-e29c-4af8-8eb9-0586c3c068d5",
+                                    "sku": "light_coffee",
+                                    "name": "Light Roast Collection",
+                                    "description": "Enjoy a new light roast coffee each month.&nbsp;",
+                                    "qty": "5",
+                                    "total_qty": null,
+                                    "price": "19",
+                                    "cost": "5",
+                                    "billing_frequency": null,
+                                    "contract_term": null,
+                                    "pricing_method": "flat",
+                                    "type": "product",
+                                    "reference_type": "catalog",
+                                    "reference_id": "3b90acee-c322-7b4d-c1a2-8088a8bcfae2",
+                                    "options": {
+                                      "qty_editable": false,
+                                      "selected": true
+                                    },
+                                    "custom_columns": {},
+                                    "multipliers": {},
+                                    "discounts": {
+                                      "Discount": {
+                                        "type": "percent",
+                                        "value": "7"
+                                      }
+                                    },
+                                    "fees": {},
+                                    "taxes": {},
+                                    "total": "88.35",
+                                    "external_columns": {},
+                                    "overall_total": null,
+                                    "thumbnail": null,
+                                    "images": [],
+                                    "merged_data": {
+                                      "Name": "Light Roast Collection",
+                                      "Description": "Enjoy a new light roast coffee each month.&nbsp;",
+                                      "Thumbnail": null,
+                                      "Images": [],
+                                      "Quantity": "5",
+                                      "Price": "19",
+                                      "Discount": {
+                                        "value": "7",
+                                        "type": "percent"
+                                      },
+                                      "SKU": "light_coffee",
+                                      "Cost": "5"
+                                    }
+                                  }
+                                ],
+                                "settings": {
+                                  "selection_type": "custom",
+                                  "optional": false,
+                                  "selected": true,
+                                  "data_merge_enabled": true
+                                }
+                              },
+                              {
+                                "id": "c63d71ed-957f-45f6-9a67-41d1ddf26065",
+                                "name": "EXTRAS",
+                                "total": "500",
+                                "summary": {
+                                  "total": "500",
+                                  "subtotal": "0",
+                                  "one_time_subtotal": "0",
+                                  "recurring_subtotal": [],
+                                  "total_qty": null,
+                                  "custom_fields": {},
+                                  "discounts": {},
+                                  "fees": {},
+                                  "taxes": {
+                                    "Tax": {
+                                      "type": "percent",
+                                      "value": "0"
+                                    }
+                                  },
+                                  "total_section_value": null
+                                },
+                                "columns": [
+                                  {
+                                    "header": "ITEM",
+                                    "name": "Name",
+                                    "merge_name": "Name",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "Description",
+                                    "name": "Description",
+                                    "merge_name": "Description",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "QTY",
+                                    "name": "Quantity",
+                                    "merge_name": "Quantity",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "UNIT PRICE",
+                                    "name": "Price",
+                                    "merge_name": "Price",
+                                    "hidden": false
+                                  },
+                                  {
+                                    "header": "SKU",
+                                    "name": "SKU",
+                                    "merge_name": "SKU",
+                                    "hidden": true
+                                  },
+                                  {
+                                    "header": "Cost",
+                                    "name": "Cost",
+                                    "merge_name": "Cost",
+                                    "hidden": true
+                                  },
+                                  {
+                                    "header": "AMOUNT",
+                                    "name": "Total",
+                                    "merge_name": "Total",
+                                    "hidden": false
+                                  }
+                                ],
+                                "items": [
+                                  {
+                                    "id": "3fa8c071-7409-4a30-ab8a-3dfc0b2df71b",
+                                    "sku": "coffee_mug",
+                                    "name": "Coffee Magic Mug",
+                                    "description": "Meticulously crafted in Italy these classic glass coffee mugs.&nbsp;",
+                                    "qty": "25",
+                                    "total_qty": null,
+                                    "price": "20",
+                                    "cost": "5",
+                                    "billing_frequency": null,
+                                    "contract_term": null,
+                                    "pricing_method": "volume_based_flat",
+                                    "type": "product",
+                                    "reference_type": "catalog",
+                                    "reference_id": "53c5a3d0-6d25-1e00-cf79-1edf5be7c62e",
+                                    "options": {
+                                      "qty_editable": true,
+                                      "selected": true
+                                    },
+                                    "custom_columns": {},
+                                    "multipliers": {},
+                                    "discounts": {},
+                                    "fees": {},
+                                    "taxes": {},
+                                    "total": "500",
+                                    "external_columns": {},
+                                    "overall_total": null,
+                                    "thumbnail": null,
+                                    "images": [],
+                                    "merged_data": {
+                                      "Name": "Coffee Magic Mug",
+                                      "Description": "Meticulously crafted in Italy these classic glass coffee mugs.&nbsp;",
+                                      "Thumbnail": null,
+                                      "Images": [],
+                                      "Price": "20",
+                                      "Quantity": "25",
+                                      "SKU": "coffee_mug",
+                                      "Cost": "5"
+                                    }
+                                  }
+                                ],
+                                "settings": {
+                                  "selection_type": "custom",
+                                  "optional": false,
+                                  "selected": true,
+                                  "data_merge_enabled": true
+                                }
+                              }
+                            ],
+                            "merge_rules": [],
+                            "settings": {
+                              "selection_type": "custom"
+                            }
+                          }
+                        ]
+                      },
                       "tags": [],
                       "roles": [
                         {
-                          "id": "UDhBsFhy4857fsdBJ11FuL",
-                          "name": "Client",
-                          "signing_order": null,
+                          "id": "TkGjrYnvAkJcQGrjDmCxCZ",
+                          "name": "Sender",
+                          "signing_order": "1",
                           "preassigned_person": {
-                            "email": "john@example.com",
-                            "first_name": "John",
-                            "last_name": "Doe",
-                            "type": "preassigned contact",
+                            "email": null,
+                            "type": "document sender",
                             "placeholder_name": null,
                             "placeholder_source": null
                           }
                         },
                         {
-                          "id": "2mN5HBcG8JdKpQwXrLfYvT",
-                          "name": "Manager",
-                          "signing_order": "1",
+                          "id": "7BNbexcppaHkaALftXZsUR",
+                          "name": "Client",
+                          "signing_order": "2",
                           "preassigned_person": {
                             "email": null,
-                            "type": "preassigned contact group",
+                            "type": "document sender",
+                            "placeholder_name": null,
+                            "placeholder_source": null
+                          }
+                        },
+                        {
+                          "id": "raJMn9Thi6QzPiH4VzCWJK",
+                          "name": "CC role",
+                          "signing_order": "3",
+                          "preassigned_person": {
+                            "email": "alex.nowak@example.com",
+                            "type": "preassigned contact",
                             "placeholder_name": null,
                             "placeholder_source": null,
-                            "members": [
-                              {
-                                "email": "alice@example.com",
-                                "first_name": "Alice",
-                                "last_name": "Johnson"
-                              },
-                              {
-                                "email": "bob@example.com",
-                                "first_name": "Bob",
-                                "last_name": "Smith"
-                              }
-                            ]
+                            "first_name": "Alex",
+                            "last_name": "Nowak"
                           }
                         }
                       ],
                       "version": "2",
-                      "content_placeholders": [],
-                      "tables": [
+                      "content_placeholders": [
                         {
-                          "name": "Table_1"
+                          "uuid": "5f82c420-f9fb-48d6-b8ae-fb96e3691510",
+                          "block_id": "Content Placeholder 1",
+                          "description": ""
                         }
                       ],
-                      "images": []
+                      "images": [
+                        {
+                          "name": "Image 1",
+                          "block_uuid": "3560dcc9-85a5-41ac-8a1e-f5f70d636b7b",
+                          "urls": [
+                            "https://4d8f1a20c9603b7e2d419f.images.pandadoc-static.com/images/4d8f1a20c9603b7e2d419f/9f3c7a1b2e4d6f80a1c3e5b7d9f0a2c4"
+                          ]
+                        },
+                        {
+                          "name": "Image 2",
+                          "block_uuid": "1ffc3b56-7d47-4461-9136-66101df7f9bf",
+                          "urls": [
+                            ""
+                          ]
+                        }
+                      ],
+                      "tables": [
+                        {
+                          "name": "Table 1"
+                        }
+                      ],
+                      "lock": null
                     }
                   }
                 }
@@ -16647,6 +17400,7 @@
           },
           "placeholder": {
             "type": "string",
+            "nullable": true,
             "description": "Placeholder of a field"
           },
           "assigned_to": {
@@ -16770,6 +17524,7 @@
               "value": {
                 "type": "string",
                 "format": "date-time",
+                "nullable": true,
                 "description": "Value of the Date field.",
                 "example": "2024-01-01T00:00:00Z"
               },
@@ -16803,6 +17558,7 @@
             "properties": {
               "value": {
                 "type": "string",
+                "nullable": true,
                 "description": "Value of the Dropdown field.",
                 "example": "dropdown item 1"
               },
@@ -16894,6 +17650,7 @@
             "properties": {
               "value": {
                 "type": "string",
+                "nullable": true,
                 "description": "Value of the Radio Buttons field.",
                 "example": "Option 1"
               },
@@ -21314,6 +22071,503 @@
           }
         }
       },
+      "RoleAssignedTo": {
+        "title": "Role",
+        "description": "A template field's assignment to a template role, rather than an actual recipient.\n",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateDetailsRole"
+          },
+          {
+            "title": "RoleAssignedToDetails",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "role"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldBase": {
+        "description": "Properties shared by every template field type; each concrete template field schema composes these via `allOf`.",
+        "type": "object",
+        "properties": {
+          "uuid": {
+            "type": "string",
+            "example": "6ce1a193-04da-4023-98c3-51ef1b8747b9"
+          },
+          "name": {
+            "type": "string",
+            "description": "Name of a field"
+          },
+          "title": {
+            "type": "string"
+          },
+          "placeholder": {
+            "type": "string",
+            "nullable": true,
+            "description": "Placeholder of a field"
+          },
+          "assigned_to": {
+            "$ref": "#/components/schemas/RoleAssignedTo"
+          },
+          "field_id": {
+            "type": "string",
+            "example": "FieldId1"
+          },
+          "is_filled": {
+            "type": "boolean",
+            "description": "Whether the field has a completed value according to its type.\n"
+          },
+          "type": {
+            "$ref": "#/components/schemas/DocumentFieldTypeEnum"
+          }
+        }
+      },
+      "TemplateFieldCheckbox": {
+        "title": "Template Field Checkbox",
+        "description": "A checkbox field on a template whose value is a boolean.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldCheckboxDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "boolean",
+                "description": "Value of the Checkbox field.",
+                "example": true
+              },
+              "merge_field": {
+                "type": "string",
+                "nullable": true,
+                "example": "MergeId"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "checkbox"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldCollectFile": {
+        "title": "Template Field Collect File",
+        "description": "A file-upload field on a template where the assigned role attaches a file.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldCollectFileDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "$ref": "#/components/schemas/FieldCollectFileValue"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "collect_file"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldDate": {
+        "title": "Template Field Date",
+        "description": "A date field on a template whose value is an RFC 3339 date-time string.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldDateDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "string",
+                "format": "date-time",
+                "nullable": true,
+                "description": "Value of the Date field.",
+                "example": "2024-01-01T00:00:00Z"
+              },
+              "merge_field": {
+                "type": "string",
+                "nullable": true,
+                "example": "MergeId"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "date"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldDropdown": {
+        "title": "Template Field Dropdown",
+        "description": "A dropdown field on a template whose value is the label of the selected option.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldDropdownDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "string",
+                "nullable": true,
+                "description": "Value of the Dropdown field.",
+                "example": "dropdown item 1"
+              },
+              "merge_field": {
+                "type": "string",
+                "nullable": true,
+                "example": "MergeId"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "dropdown"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldInitials": {
+        "title": "Template Field Initials",
+        "description": "An initials field on a template; carries no pre-fillable value.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldInitialsDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "object",
+                "description": "Value of the Initials field. Always empty object.",
+                "example": {}
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "initials"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldPayment": {
+        "title": "Template Field Payment Details",
+        "description": "A payment field on a template where the assigned role settles the payment request.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldPaymentDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "string",
+                "description": "Value of the Payment field. Always empty string.",
+                "example": ""
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "payment_details"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldRadioButtons": {
+        "title": "Template Field Radio Buttons",
+        "description": "A radio-buttons field on a template whose value is the selected option.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldRadioButtonsDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "string",
+                "nullable": true,
+                "description": "Value of the Radio Buttons field.",
+                "example": "Option 1"
+              },
+              "merge_field": {
+                "type": "string",
+                "nullable": true,
+                "example": "MergeId"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "radio_buttons"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldSignature": {
+        "title": "Template Field Signature",
+        "description": "A signature field on a template; carries no pre-fillable value.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldSignatureDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "object",
+                "description": "Value of the Signature field. Always empty object.",
+                "example": {}
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "signature"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldStamp": {
+        "title": "Template Field Stamp",
+        "description": "A stamp field on a template; carries no pre-fillable value.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldStampDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "object",
+                "description": "Value of the Stamp field. Always empty object.",
+                "example": {}
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "stamp"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateFieldText": {
+        "title": "Template Field Text",
+        "description": "A free-form text field on a template whose value is a string.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldBase"
+          },
+          {
+            "title": "TemplateFieldTextDetails",
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "value": {
+                "type": "string",
+                "description": "Value of the Text field.",
+                "example": "Some text"
+              },
+              "merge_field": {
+                "type": "string",
+                "example": "MergeId",
+                "nullable": true
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "text"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "TemplateField": {
+        "description": "A field defined on a template. Unlike document fields, template fields are assigned to a template role (`RoleAssignedTo`) rather than a document recipient. The concrete shape is selected by the `type` discriminator.",
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/TemplateFieldCheckbox"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldCollectFile"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldDate"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldDropdown"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldInitials"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldPayment"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldRadioButtons"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldSignature"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldStamp"
+          },
+          {
+            "$ref": "#/components/schemas/TemplateFieldText"
+          }
+        ],
+        "discriminator": {
+          "propertyName": "type",
+          "mapping": {
+            "checkbox": "#/components/schemas/TemplateFieldCheckbox",
+            "collect_file": "#/components/schemas/TemplateFieldCollectFile",
+            "date": "#/components/schemas/TemplateFieldDate",
+            "dropdown": "#/components/schemas/TemplateFieldDropdown",
+            "initials": "#/components/schemas/TemplateFieldInitials",
+            "payment_details": "#/components/schemas/TemplateFieldPayment",
+            "radio_buttons": "#/components/schemas/TemplateFieldRadioButtons",
+            "signature": "#/components/schemas/TemplateFieldSignature",
+            "stamp": "#/components/schemas/TemplateFieldStamp",
+            "text": "#/components/schemas/TemplateFieldText"
+          }
+        }
+      },
+      "PricingTableResponseColumn": {
+        "type": "object",
+        "description": "Column definition in a pricing table.",
+        "properties": {
+          "header": {
+            "type": "string",
+            "nullable": true,
+            "description": "Column header text shown to users. `null` when the column is hidden.",
+            "example": "Name"
+          },
+          "name": {
+            "type": "string",
+            "description": "Internal column identifier.",
+            "example": "Name"
+          },
+          "merge_name": {
+            "type": "string",
+            "nullable": true,
+            "description": "Name used to reference this column's value in merge fields. `null` for columns that can't be merged (e.g. images).",
+            "example": "Name"
+          },
+          "hidden": {
+            "type": "boolean",
+            "description": "Whether this column is hidden from the pricing table's display."
+          }
+        }
+      },
+      "TemplatePricingTableResponse": {
+        "description": "A pricing table as stored in a template, extending the base pricing table response with column definitions and catalog data-merge state.",
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/PricingTableResponse"
+          },
+          {
+            "title": "TemplatePricingTableResponseDetails",
+            "type": "object",
+            "properties": {
+              "data_merge_enabled": {
+                "type": "boolean",
+                "description": "Whether this pricing table's data is kept in sync with its linked catalog items."
+              },
+              "columns": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PricingTableResponseColumn"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "TemplatePricingResponse": {
+        "type": "object",
+        "description": "Pricing data of a template: every pricing table and quote it contains, plus the overall template total across them.",
+        "properties": {
+          "tables": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TemplatePricingTableResponse"
+            }
+          },
+          "quotes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/QuoteResponse"
+            }
+          },
+          "total": {
+            "type": "string",
+            "example": "11500"
+          }
+        }
+      },
       "TemplateDetailsContentPlaceholder": {
         "type": "object",
         "description": "Content placeholder block defined within a template.",
@@ -21408,6 +22662,7 @@
               },
               "membership_id": {
                 "type": "string",
+                "description": "Workspace membership ID of the user who created the template.",
                 "example": "RyMNXBjBPRppw56TfYBrXi"
               }
             }
@@ -21429,7 +22684,7 @@
             "type": "array",
             "description": "Template fields.",
             "items": {
-              "$ref": "#/components/schemas/Field"
+              "$ref": "#/components/schemas/TemplateField"
             },
             "example": [
               {
@@ -21445,7 +22700,7 @@
                     "email": "test@panddoc.com",
                     "type": "preassigned contact"
                   },
-                  "type": "recipient"
+                  "type": "role"
                 },
                 "merge_field": "Favorite.Color",
                 "field_id": "text1",
@@ -21455,7 +22710,7 @@
             ]
           },
           "pricing": {
-            "$ref": "#/components/schemas/PricingResponse"
+            "$ref": "#/components/schemas/TemplatePricingResponse"
           },
           "tags": {
             "type": "array",
@@ -21495,6 +22750,16 @@
             "items": {
               "$ref": "#/components/schemas/TemplateDetailsImage"
             }
+          },
+          "lock": {
+            "type": "object",
+            "description": "Active editing lock on the template, if any. `null` when the template is not locked or the lock has expired.\n",
+            "nullable": true,
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/DocumentLockInfo"
+              }
+            ]
           }
         }
       },
