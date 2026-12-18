@@ -29,7 +29,7 @@ info:
   license:
     name: MIT
     url: https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE
-  version: 9.3.3
+  version: 9.4.0
 servers:
   - url: https://api.pandadoc.com
     description: Public API
@@ -2904,7 +2904,16 @@ paths:
           $ref: '#/components/responses/429TooManyRequests'
     post:
       summary: Create Document Attachment
-      description: Creates an attachment for a particular document
+      description: |
+        Creates an attachment for a particular document from a file URL.
+
+        > ⏱️ PandaDoc downloads the file after it sends the response.
+        >
+        > If the download fails, PandaDoc does not add the attachment, and the
+        > response does not show the error. For example, the download fails when
+        > the URL redirects, the host does not respond, or the file is larger than
+        > 50 MB. To make sure that PandaDoc added the attachment, list the document
+        > attachments.
       operationId: create-document-attachment
       tags:
         - Document Attachments
@@ -11952,8 +11961,10 @@ components:
       properties:
         urls:
           type: array
+          description: URLs of the images to put in the block. Each URL must use HTTPS on port 443 and a host name, not an IP address. URLs with credentials (`https://user:password@host/`) are rejected. Each URL can be at most 2048 characters long.
           items:
             type: string
+            maxLength: 2048
           example:
             - https://s3.amazonaws.com/pd-static-content/public-docs/pandadoc-panda-bear.png
         name:
@@ -15341,7 +15352,8 @@ components:
           properties:
             source:
               type: string
-              description: URL link to the file to be attached to a document
+              maxLength: 2048
+              description: URL of the file to attach to the document. The URL must use HTTPS on port 443 and a host name, not an IP address. URLs with credentials (`https://user:password@host/`) are rejected. The URL can be at most 2048 characters long. The file can be at most 50 MB (52,428,800 bytes).
               example: https://is3-ssl.mzstatic.com/1e7fbd74-d10c-8e3a-63c3-0beb3ea231a5/512x512bb.jpg
         - $ref: '#/components/schemas/DocumentAttachmentMetadata'
     DocumentAttachmentCreateFromFileRequest:
@@ -15353,7 +15365,7 @@ components:
             file:
               type: string
               format: binary
-              description: Binary file to be attached to a document
+              description: Binary file to be attached to a document. The file can be at most 50 MB (52,428,800 bytes).
         - $ref: '#/components/schemas/DocumentAttachmentMetadata'
     DocumentFieldsPlacementFilterEnum:
       type: string
