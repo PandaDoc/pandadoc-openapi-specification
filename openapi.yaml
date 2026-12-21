@@ -29,7 +29,7 @@ info:
   license:
     name: MIT
     url: https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE
-  version: 9.4.0
+  version: 9.5.0
 servers:
   - url: https://api.pandadoc.com
     description: Public API
@@ -2444,7 +2444,8 @@ paths:
           schema:
             type: boolean
             default: false
-          description: Download document bundle as a zip-archive of separate PDFs (1 file per section).
+          description: |
+            Download document bundle as a zip-archive of separate PDFs (1 file per section; when combined with `certificate=single`, the archive also includes a separate consolidated certificate PDF).
           examples:
             Single Combined PDF:
               value: false
@@ -2455,14 +2456,20 @@ paths:
           required: false
           description: |
             Select the certificate mode for the downloaded document. `per_section`
-            includes a certificate after each section; `no_certificate` omits it.
-            The requested mode must be allowed by the workspace settings. If omitted,
-            the document is downloaded with `per_section`.
+            includes a certificate after each section; `single` (beta) places one
+            consolidated certificate at the end of the combined PDF, or as a separate
+            certificate PDF (`certificate_{ref_number}.pdf`) alongside
+            certificate-free section PDFs when `separate_files=true`;
+            `no_certificate` omits it. Workspace settings do not restrict the
+            requested mode. If omitted, the document is downloaded with
+            `per_section`.
           schema:
             $ref: '#/components/schemas/DocumentDownloadCertificateModeEnum'
           examples:
             Certificate per section:
               value: per_section
+            Single certificate (beta):
+              value: single
             No certificate:
               value: no_certificate
       responses:
@@ -15125,6 +15132,7 @@ components:
       enum:
         - per_section
         - no_certificate
+        - single
       default: per_section
     DocumentDownloadValidationError:
       type: object

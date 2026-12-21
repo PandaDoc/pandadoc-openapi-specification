@@ -13,7 +13,7 @@
       "name": "MIT",
       "url": "https://github.com/PandaDoc/pandadoc-openapi-specification/blob/main/LICENSE"
     },
-    "version": "9.4.0"
+    "version": "9.5.0"
   },
   "servers": [
     {
@@ -3199,7 +3199,7 @@
               "type": "boolean",
               "default": false
             },
-            "description": "Download document bundle as a zip-archive of separate PDFs (1 file per section).",
+            "description": "Download document bundle as a zip-archive of separate PDFs (1 file per section; when combined with `certificate=single`, the archive also includes a separate consolidated certificate PDF).\n",
             "examples": {
               "Single Combined PDF": {
                 "value": false
@@ -3213,13 +3213,16 @@
             "name": "certificate",
             "in": "query",
             "required": false,
-            "description": "Select the certificate mode for the downloaded document. `per_section`\nincludes a certificate after each section; `no_certificate` omits it.\nThe requested mode must be allowed by the workspace settings. If omitted,\nthe document is downloaded with `per_section`.\n",
+            "description": "Select the certificate mode for the downloaded document. `per_section`\nincludes a certificate after each section; `single` (beta) places one\nconsolidated certificate at the end of the combined PDF, or as a separate\ncertificate PDF (`certificate_{ref_number}.pdf`) alongside\ncertificate-free section PDFs when `separate_files=true`;\n`no_certificate` omits it. Workspace settings do not restrict the\nrequested mode. If omitted, the document is downloaded with\n`per_section`.\n",
             "schema": {
               "$ref": "#/components/schemas/DocumentDownloadCertificateModeEnum"
             },
             "examples": {
               "Certificate per section": {
                 "value": "per_section"
+              },
+              "Single certificate (beta)": {
+                "value": "single"
               },
               "No certificate": {
                 "value": "no_certificate"
@@ -20409,7 +20412,8 @@
         "description": "Certificate placement in the downloaded protected document.",
         "enum": [
           "per_section",
-          "no_certificate"
+          "no_certificate",
+          "single"
         ],
         "default": "per_section"
       },
